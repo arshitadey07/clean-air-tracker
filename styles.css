@@ -1,0 +1,242 @@
+body {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(15, 118, 110, 0.06),
+      transparent 35%
+    ),
+    #f8fafc;
+}
+
+.card {
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.07);
+}
+
+.score-ring {
+  width: 120px;
+  height: 120px;
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 800;
+  border: 10px solid currentColor;
+}
+
+.gap-item {
+  border-left: 4px solid;
+}
+
+.gap-high {
+  border-color: #dc2626;
+}
+
+.gap-medium {
+  border-color: #d97706;
+}
+
+.gap-low {
+  border-color: #2563eb;
+}
+
+.metric-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.fade-in {
+  animation: fadeIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.table th {
+  white-space: nowrap;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+.progress-bar {
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+body {
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(15, 118, 110, 0.06),
+      transparent 35%
+    ),
+    #f8fafc;
+}
+
+
+.card {
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 25px
+    rgba(15, 23, 42, 0.07);
+}
+
+
+.chart-container {
+  position: relative;
+  width: 100%;
+  height: 360px;
+}
+
+
+.chart-large {
+  height: 330px;
+}
+
+
+.progress-track {
+  width: 100%;
+  height: 8px;
+
+  background:
+    #e2e8f0;
+
+  border-radius:
+    999px;
+
+  overflow:
+    hidden;
+}
+
+
+.progress-fill {
+  height: 100%;
+
+  background:
+    #0f766e;
+
+  border-radius:
+    inherit;
+
+  transition:
+    width 0.3s ease;
+}
+
+
+.gap-item {
+  border-left:
+    4px solid;
+}
+
+
+.gap-high {
+  border-color:
+    #dc2626;
+}
+
+
+.gap-medium {
+  border-color:
+    #d97706;
+}
+
+
+.gap-low {
+  border-color:
+    #2563eb;
+}
+
+
+.stat-mini {
+  background:
+    white;
+
+  border-radius:
+    10px;
+
+  padding:
+    10px;
+
+  display:
+    flex;
+
+  flex-direction:
+    column;
+
+  gap:
+    3px;
+}
+
+
+.stat-mini span {
+  font-size:
+    0.75rem;
+
+  color:
+    rgba(15, 23, 42, 0.55);
+}
+
+
+.stat-mini strong {
+  font-size:
+    1.2rem;
+}
+
+
+.table th {
+  white-space:
+    nowrap;
+}
+
+
+.table td {
+  vertical-align:
+    middle;
+}
+
+
+@media (max-width: 768px) {
+
+  .chart-container {
+    height: 300px;
+  }
+
+  .chart-large {
+    height: 280px;
+  }
+
+}
+
