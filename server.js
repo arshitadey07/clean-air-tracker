@@ -1,9 +1,13 @@
-require('dotenv').config();
+try {
+  require('dotenv').config();
+} catch (e) {
+  // dotenv not available, use environment variables directly
+}
 
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
-const ai = require('./ai/aiService');
+const ai = require('./aiService');
 const cities = require('./seed');
 
 const {
@@ -13,7 +17,7 @@ const {
 
 const {
   getPolicyAdvice
-} = require('./ai/aiService');
+} = require('./aiService');
 
 const {
   validateAction,
@@ -38,11 +42,16 @@ app.use(
 
 
 app.use(
+  express.static(__dirname)
+);
+
+// Serve node_modules for Speed Insights
+app.use(
+  '/node_modules',
   express.static(
     path.join(
       __dirname,
-      '..',
-      'public'
+      'node_modules'
     )
   )
 );
