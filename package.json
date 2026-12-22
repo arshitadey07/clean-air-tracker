@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@google/genai": "^2.21.0",
+    "@vercel/speed-insights": "^2.1.1",
     "cors": "^2.8.5",
     "express": "^4.19.2"
   },
